@@ -40,7 +40,7 @@ namespace BusquedaB_Validadicion_codigo
             new CodigoDescuento { Codigo = 400 }
         };
 
-            // Ordenar antes de usar búsqueda binaria
+            
             OrdenarCodigos(codigos);
 
             SearchCodigoService searchCodigoService = new SearchCodigoService();
